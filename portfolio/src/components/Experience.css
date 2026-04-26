@@ -1,0 +1,121 @@
+.experience-section {
+  padding: 100px 150px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.exp-inner {
+  display: flex;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.exp-tabs {
+  display: flex;
+  flex-direction: column;
+  min-width: 140px;
+  border-left: 2px solid var(--lightest-navy);
+}
+
+.exp-tab {
+  background: none;
+  border: none;
+  border-left: 2px solid transparent;
+  margin-left: -2px;
+  padding: 12px 20px;
+  color: var(--slate);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+
+.exp-tab:hover {
+  color: var(--green);
+  background: var(--light-navy);
+}
+
+.exp-tab.active {
+  color: var(--green);
+  border-left-color: var(--green);
+  background: var(--light-navy);
+}
+
+.exp-content {
+  flex: 1;
+}
+
+.exp-title {
+  color: var(--lightest-slate);
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0 0 8px;
+}
+
+.exp-company {
+  color: var(--green);
+}
+
+.exp-period {
+  color: var(--slate);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  margin: 0 0 20px;
+}
+
+.exp-desc {
+  color: var(--slate);
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0 0 20px;
+}
+
+.exp-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.exp-tech li {
+  color: var(--green);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  background: var(--light-navy);
+  padding: 4px 10px;
+  border-radius: 3px;
+}
+
+@media (max-width: 768px) {
+  .experience-section {
+    padding: 80px 25px;
+  }
+
+  .exp-inner {
+    flex-direction: column;
+  }
+
+  .exp-tabs {
+    flex-direction: row;
+    border-left: none;
+    border-bottom: 2px solid var(--lightest-navy);
+    overflow-x: auto;
+  }
+
+  .exp-tab {
+    border-left: none;
+    border-bottom: 2px solid transparent;
+    margin-left: 0;
+    margin-bottom: -2px;
+    white-space: nowrap;
+  }
+
+  .exp-tab.active {
+    border-left-color: transparent;
+    border-bottom-color: var(--green);
+  }
+}

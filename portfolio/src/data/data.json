@@ -1,0 +1,102 @@
+{
+  "personal": {
+    "name": "Abdul Momin",
+    "title": "Full Stack Developer",
+    "tagline": "I build things for the web.",
+    "description": "I'm a full-stack developer specializing in building exceptional digital experiences. Currently focused on building accessible, human-centered products.",
+    "email": "abdulmomin@example.com",
+    "github": "https://github.com/abdulmomin",
+    "linkedin": "https://linkedin.com/in/abdulmomin",
+    "twitter": "https://twitter.com/abdulmomin",
+    "resume": "#"
+  },
+  "about": {
+    "paragraphs": [
+      "Hello! I'm Abdul, a software developer based in Bangladesh who enjoys creating things that live on the internet. I develop exceptional websites and web apps that provide intuitive, pixel-perfect user interfaces with efficient and modern backends.",
+      "Shortly after graduating, I joined a startup where I worked on a wide variety of interesting and meaningful projects on a daily basis. Here are a few technologies I've been working with recently:"
+    ],
+    "skills": ["JavaScript (ES6+)", "TypeScript", "React", "Node.js", "Next.js", "MongoDB"]
+  },
+  "experience": [
+    {
+      "id": 1,
+      "company": "Upwork",
+      "title": "Freelance Full Stack Developer",
+      "period": "2022 — Present",
+      "description": "Deliver high-quality, robust production code for a diverse array of projects for clients. Provide leadership within engineering department through close collaboration, knowledge shares, and mentorship.",
+      "technologies": ["React", "Node.js", "MongoDB", "TypeScript"]
+    },
+    {
+      "id": 2,
+      "company": "Tech Company",
+      "title": "Junior Web Developer",
+      "period": "2021 — 2022",
+      "description": "Worked closely with a small team of developers to build and maintain client websites. Collaborated with designers to implement pixel-perfect UI components.",
+      "technologies": ["JavaScript", "React", "CSS", "REST APIs"]
+    },
+    {
+      "id": 3,
+      "company": "Startup Inc",
+      "title": "Frontend Developer Intern",
+      "period": "2020 — 2021",
+      "description": "Assisted in developing and maintaining web applications. Gained hands-on experience with modern frontend frameworks and tools.",
+      "technologies": ["HTML", "CSS", "JavaScript", "Vue.js"]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "E-Commerce Platform",
+      "description": "A full-featured e-commerce platform with product listings, cart functionality, user authentication, and payment integration. Built with React, Node.js, and MongoDB.",
+      "technologies": ["React", "Node.js", "MongoDB", "Stripe", "Tailwind CSS"],
+      "github": "https://github.com/abdulmomin",
+      "live": "#",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Task Management App",
+      "description": "A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration features.",
+      "technologies": ["React", "Firebase", "TypeScript", "Framer Motion"],
+      "github": "https://github.com/abdulmomin",
+      "live": "#",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Social Media Dashboard",
+      "description": "A comprehensive social media analytics dashboard that aggregates data from multiple platforms and presents insights through interactive charts.",
+      "technologies": ["Next.js", "Chart.js", "REST APIs", "Tailwind CSS"],
+      "github": "https://github.com/abdulmomin",
+      "live": "#",
+      "featured": true
+    },
+    {
+      "id": 4,
+      "title": "Weather App",
+      "description": "A beautiful weather application with location-based forecasts, animated weather icons, and a 7-day forecast view.",
+      "technologies": ["React", "OpenWeather API", "CSS Animations"],
+      "github": "https://github.com/abdulmomin",
+      "live": "#",
+      "featured": false
+    },
+    {
+      "id": 5,
+      "title": "Blog Platform",
+      "description": "A full-stack blog platform with markdown support, categories, tags, and an admin dashboard for content management.",
+      "technologies": ["Next.js", "PostgreSQL", "Prisma", "MDX"],
+      "github": "https://github.com/abdulmomin",
+      "live": "#",
+      "featured": false
+    },
+    {
+      "id": 6,
+      "title": "Chat Application",
+      "description": "A real-time chat application with private messaging, group chats, file sharing, and emoji support.",
+      "technologies": ["React", "Socket.io", "Node.js", "MongoDB"],
+      "github": "https://github.com/abdulmomin",
+      "live": "#",
+      "featured": false
+    }
+  ]
+}
