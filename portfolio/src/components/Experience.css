@@ -1,57 +1,77 @@
 .experience-section {
-  padding: 100px 150px;
-  max-width: 900px;
+  max-width: 700px;
   margin: 0 auto;
+  padding: 100px 0;
 }
 
 .exp-inner {
   display: flex;
-  gap: 40px;
-  margin-top: 40px;
+  min-height: 340px;
 }
 
 .exp-tabs {
+  position: relative;
+  z-index: 3;
+  width: max-content;
+  padding: 0;
+  margin: 0;
+  list-style: none;
   display: flex;
   flex-direction: column;
-  min-width: 140px;
-  border-left: 2px solid var(--lightest-navy);
 }
 
 .exp-tab {
-  background: none;
-  border: none;
-  border-left: 2px solid transparent;
-  margin-left: -2px;
-  padding: 12px 20px;
+  display: inline-block;
+  text-decoration: none;
+  text-decoration-skip-ink: auto;
+  position: relative;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: var(--tab-height);
+  padding: 0 20px 2px;
+  border-left: 2px solid var(--lightest-navy);
+  background-color: transparent;
   color: var(--slate);
   font-family: var(--font-mono);
   font-size: 13px;
   text-align: left;
-  cursor: pointer;
-  transition: all 0.3s;
   white-space: nowrap;
+  cursor: pointer;
+  border-top: none;
+  border-right: none;
+  border-bottom: none;
+  min-width: 120px;
 }
 
-.exp-tab:hover {
+.exp-tab:hover,
+.exp-tab:focus {
+  background-color: var(--light-navy);
   color: var(--green);
-  background: var(--light-navy);
+  outline: none;
 }
 
 .exp-tab.active {
+  background-color: var(--light-navy);
   color: var(--green);
   border-left-color: var(--green);
-  background: var(--light-navy);
 }
 
 .exp-content {
-  flex: 1;
+  position: relative;
+  width: 100%;
+  height: auto;
+  padding-top: 10px;
+  padding-left: 30px;
 }
 
 .exp-title {
-  color: var(--lightest-slate);
-  font-size: 20px;
+  margin-bottom: 2px;
+  font-size: clamp(16px, 5vw, 22px);
   font-weight: 500;
-  margin: 0 0 8px;
+  line-height: 1.3;
+  color: var(--lightest-slate);
 }
 
 .exp-company {
@@ -59,63 +79,89 @@
 }
 
 .exp-period {
-  color: var(--slate);
+  margin-bottom: 25px;
+  color: var(--light-slate);
   font-family: var(--font-mono);
   font-size: 13px;
-  margin: 0 0 20px;
 }
 
 .exp-desc {
+  padding: 0;
+  margin: 0;
   color: var(--slate);
-  font-size: 16px;
-  line-height: 1.7;
-  margin: 0 0 20px;
+  font-size: 18px;
+  line-height: 1.5;
+  margin-bottom: 20px;
 }
 
 .exp-tech {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  list-style: none;
+  position: relative;
+  z-index: 2;
+  margin: 25px 0 10px;
   padding: 0;
-  margin: 0;
+  list-style: none;
 }
 
 .exp-tech li {
-  color: var(--green);
+  margin: 0 10px 5px 0;
+  color: var(--slate);
   font-family: var(--font-mono);
-  font-size: 12px;
-  background: var(--light-navy);
-  padding: 4px 10px;
-  border-radius: 3px;
+  font-size: 13px;
+  white-space: nowrap;
 }
 
 @media (max-width: 768px) {
   .experience-section {
-    padding: 80px 25px;
+    padding: 80px 0;
   }
 
   .exp-inner {
-    flex-direction: column;
+    display: block;
+    min-height: 0;
   }
 
   .exp-tabs {
+    display: flex;
     flex-direction: row;
-    border-left: none;
-    border-bottom: 2px solid var(--lightest-navy);
+    flex-wrap: nowrap;
     overflow-x: auto;
+    width: calc(100% + 100px);
+    padding-left: 50px;
+    margin-left: -50px;
+    margin-bottom: 30px;
+    border-left: 0;
+    border-bottom: 2px solid var(--lightest-navy);
   }
 
   .exp-tab {
-    border-left: none;
-    border-bottom: 2px solid transparent;
-    margin-left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 120px;
+    padding: 0 15px;
+    border-left: 0;
+    border-bottom: 2px solid var(--lightest-navy);
+    text-align: center;
     margin-bottom: -2px;
-    white-space: nowrap;
   }
 
   .exp-tab.active {
-    border-left-color: transparent;
     border-bottom-color: var(--green);
+    border-left-color: transparent;
+  }
+
+  .exp-content {
+    padding-left: 0;
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .exp-tabs {
+    width: calc(100% + 50px);
+    padding-left: 25px;
+    margin-left: -25px;
   }
 }

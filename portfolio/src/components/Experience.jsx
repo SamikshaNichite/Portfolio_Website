@@ -10,7 +10,7 @@ export default function Experience() {
   return (
     <section id="experience" className="experience-section">
       <h2 className="section-heading">
-        <span className="section-num">02.</span> Where I've Worked
+        <span className="section-num">03.</span> Where I've Worked
       </h2>
 
       <div className="exp-inner">

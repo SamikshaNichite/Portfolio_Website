@@ -1,119 +1,124 @@
-import { useState } from 'react';
 import data from '../data/data.json';
 import './Projects.css';
 
-const GithubIcon = () => (
-  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+const BookIcon = () => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="proj-icon" aria-hidden="true">
+    <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" />
+  </svg>
+);
+
+const StarIcon = () => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+  </svg>
+);
+
+const ForkIcon = () => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <circle cx="12" cy="18" r="3" /><circle cx="6" cy="6" r="3" /><circle cx="18" cy="6" r="3" />
+    <path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9" /><path d="M12 12v3" />
   </svg>
 );
 
 const ExternalLinkIcon = () => (
-  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-    <polyline points="15 3 21 3 21 9" /><line x1="10" y1="14" x2="21" y2="3" />
-  </svg>
-);
-
-const FolderIcon = () => (
-  <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-    <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
-  </svg>
-);
-
-const SmallGithubIcon = () => (
-  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-  </svg>
-);
-
-const SmallExternalLinkIcon = () => (
-  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-    <polyline points="15 3 21 3 21 9" /><line x1="10" y1="14" x2="21" y2="3" />
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
   </svg>
 );
 
 export default function Projects() {
-  const { projects } = data;
-  const featured = projects.filter((p) => p.featured);
-  const others = projects.filter((p) => !p.featured);
-  const [showAll, setShowAll] = useState(false);
+  const { repositories, pinnedProjects } = data;
 
   return (
     <section id="work" className="projects-section">
       <h2 className="section-heading">
-        <span className="section-num">03.</span> Some Things I've Built
+        <span className="section-num">04.</span> Some Things I've Built
       </h2>
 
-      <div className="featured-projects">
-        {featured.map((project, i) => (
-          <div key={project.id} className={`featured-project${i % 2 !== 0 ? ' reverse' : ''}`}>
-            <div className="fp-img-wrapper">
-              <div className="fp-img-placeholder">
-                <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
-                  <rect width="400" height="250" fill="var(--light-navy)" />
-                  <rect x="20" y="20" width="360" height="20" rx="4" fill="var(--green)" opacity="0.3" />
-                  <rect x="20" y="55" width="280" height="12" rx="3" fill="var(--slate)" opacity="0.3" />
-                  <rect x="20" y="75" width="320" height="12" rx="3" fill="var(--slate)" opacity="0.3" />
-                  <rect x="20" y="95" width="240" height="12" rx="3" fill="var(--slate)" opacity="0.3" />
-                  <rect x="20" y="130" width="360" height="80" rx="6" fill="var(--navy)" opacity="0.5" />
-                  <text x="200" y="178" textAnchor="middle" fill="var(--green)" fontSize="16" fontFamily="monospace">{project.title}</text>
-                </svg>
-              </div>
-            </div>
+      <div className="proj-layout">
 
-            <div className="fp-content">
-              <p className="fp-label">Featured Project</p>
-              <h3 className="fp-title">{project.title}</h3>
-              <div className="fp-desc-box">
-                <p>{project.description}</p>
+        {/* LEFT — Repo list */}
+        <div className="proj-repos-col">
+          <div className="proj-repos-panel">
+            <div className="proj-repos-header">
+              <div className="proj-repos-title">
+                <BookIcon />
+                <span>Repositories</span>
               </div>
-              <ul className="fp-tech">
-                {project.technologies.map((t) => (
-                  <li key={t}>{t}</li>
-                ))}
-              </ul>
-              <div className="fp-links">
-                <a href={project.github} target="_blank" rel="noreferrer" aria-label="GitHub">
-                  <GithubIcon />
+              <span className="proj-repos-count">{repositories.length}</span>
+            </div>
+            <div className="proj-repos-list">
+              {repositories.map((repo) => (
+                <a key={repo.id} href={repo.href} target="_blank" rel="noopener noreferrer" className="proj-repo-item">
+                  <div className="proj-repo-top">
+                    <span className="proj-repo-name">{repo.name}</span>
+                    <span className="proj-repo-badge">Public</span>
+                  </div>
+                  <div className="proj-repo-meta">
+                    {repo.language && (
+                      <div className="proj-repo-lang">
+                        <span className="proj-repo-dot" style={{ backgroundColor: repo.langColor }} />
+                        <span>{repo.language}</span>
+                      </div>
+                    )}
+                    <span className="proj-repo-updated">Updated {repo.updated}</span>
+                  </div>
                 </a>
-                <a href={project.live} target="_blank" rel="noreferrer" aria-label="Live">
-                  <ExternalLinkIcon />
-                </a>
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
-
-      <h3 className="other-heading">Other Noteworthy Projects</h3>
-
-      <div className={`other-projects${showAll ? ' show-all' : ''}`}>
-        {others.map((project) => (
-          <div key={project.id} className="other-project-card">
-            <div className="op-top">
-              <FolderIcon />
-              <div className="op-links">
-                <a href={project.github} target="_blank" rel="noreferrer"><SmallGithubIcon /></a>
-                <a href={project.live} target="_blank" rel="noreferrer"><SmallExternalLinkIcon /></a>
-              </div>
-            </div>
-            <h4 className="op-title">{project.title}</h4>
-            <p className="op-desc">{project.description}</p>
-            <ul className="op-tech">
-              {project.technologies.map((t) => (
-                <li key={t}>{t}</li>
               ))}
-            </ul>
+            </div>
           </div>
-        ))}
-      </div>
+        </div>
 
-      <div className="show-more-wrapper">
-        <button className="show-more-btn" onClick={() => setShowAll(!showAll)}>
-          {showAll ? 'Show Less' : 'Show More'}
-        </button>
+        {/* RIGHT — Pinned cards */}
+        <div className="proj-pinned-col">
+          <div className="proj-pinned-header">
+            <span className="proj-pinned-label">Pinned Projects</span>
+            <div className="proj-pinned-line" />
+          </div>
+          <div className="proj-pinned-grid">
+            {pinnedProjects.map((project) => (
+              <div key={project.id} className="proj-card">
+                <a href={project.demo} target="_blank" rel="noopener noreferrer" className="proj-card-overlay" aria-label={`View ${project.title}`} />
+                <div className="proj-card-body">
+                  <div className="proj-card-title-row">
+                    <BookIcon />
+                    <a href={project.demo} target="_blank" rel="noopener noreferrer" className="proj-card-name">
+                      {project.title}
+                    </a>
+                    <span className="proj-repo-badge">Public</span>
+                  </div>
+                  <p className="proj-card-desc">{project.description}</p>
+                  <div className="proj-card-tags">
+                    {project.technologies.map((t) => (
+                      <span key={t} className="proj-card-tag">{t}</span>
+                    ))}
+                  </div>
+                </div>
+                <div className="proj-card-footer">
+                  <div className="proj-card-lang">
+                    <span className="proj-repo-dot" style={{ backgroundColor: project.langColor }} />
+                    <span>{project.language}</span>
+                  </div>
+                  <div className="proj-card-stat">
+                    <StarIcon />
+                    <span>{project.stars}</span>
+                  </div>
+                  <div className="proj-card-stat">
+                    <ForkIcon />
+                    <span>{project.forks}</span>
+                  </div>
+                  <div className="proj-card-demo-link">
+                    <a href={project.demo} target="_blank" rel="noopener noreferrer" className="proj-demo-btn">
+                      <span>Demo</span>
+                      <ExternalLinkIcon />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
       </div>
     </section>
   );

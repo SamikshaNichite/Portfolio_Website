@@ -17,6 +17,53 @@
     ],
     "skills": ["JavaScript (ES6+)", "TypeScript", "React", "Node.js", "Next.js", "MongoDB"]
   },
+  "skillCategories": [
+    {
+      "category": "Frontend",
+      "items": ["React", "Next.js", "TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3", "Tailwind CSS", "Framer Motion"]
+    },
+    {
+      "category": "Backend",
+      "items": ["Node.js", "Express.js", "REST APIs", "GraphQL", "Python", "Django"]
+    },
+    {
+      "category": "Database",
+      "items": ["MongoDB", "PostgreSQL", "MySQL", "Redis", "Prisma", "Mongoose"]
+    },
+    {
+      "category": "Tools & DevOps",
+      "items": ["Git", "GitHub", "Docker", "AWS", "Vercel", "Linux", "VS Code", "Figma"]
+    }
+  ],
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Building Scalable React Applications",
+      "excerpt": "A deep dive into patterns and best practices for building large-scale React apps that are maintainable and performant.",
+      "date": "Dec 2024",
+      "readTime": "8 min read",
+      "tags": ["React", "Architecture", "Performance"],
+      "link": "#"
+    },
+    {
+      "id": 2,
+      "title": "Mastering TypeScript Generics",
+      "excerpt": "Unlock the full power of TypeScript with generics — from basic usage to advanced patterns used in real-world codebases.",
+      "date": "Nov 2024",
+      "readTime": "6 min read",
+      "tags": ["TypeScript", "JavaScript"],
+      "link": "#"
+    },
+    {
+      "id": 3,
+      "title": "Node.js Performance Optimization",
+      "excerpt": "Practical techniques to squeeze maximum performance out of your Node.js applications in production environments.",
+      "date": "Oct 2024",
+      "readTime": "10 min read",
+      "tags": ["Node.js", "Backend", "Performance"],
+      "link": "#"
+    }
+  ],
   "experience": [
     {
       "id": 1,
@@ -43,60 +90,77 @@
       "technologies": ["HTML", "CSS", "JavaScript", "Vue.js"]
     }
   ],
-  "projects": [
+  "repositories": [
+    { "id": 1, "name": "Momin 786", "href": "https://github.com/Momin-786/Momin-786", "language": null, "langColor": null, "updated": "13 days ago" },
+    { "id": 2, "name": "Stormly WeatherWeb", "href": "https://github.com/Momin-786/Stormly_WeatherWeb", "language": "JavaScript", "langColor": "#f1e05a", "updated": "1 months ago" },
+    { "id": 3, "name": "WorkForge", "href": "https://github.com/Momin-786/WorkForge", "language": "JavaScript", "langColor": "#f1e05a", "updated": "1 months ago" },
+    { "id": 4, "name": "Principles In Code", "href": "https://github.com/Momin-786/principles-in-code", "language": "Java", "langColor": "#b07219", "updated": "1 months ago" },
+    { "id": 5, "name": "Ledgerly", "href": "https://github.com/Momin-786/Ledgerly", "language": "JavaScript", "langColor": "#f1e05a", "updated": "1 months ago" },
+    { "id": 6, "name": "Cyber Strike Unity", "href": "https://github.com/Momin-786/Cyber_Strike_-Unity-", "language": "Mathematica", "langColor": "#f1e05a", "updated": "1 months ago" },
+    { "id": 7, "name": "Modito Online Code Editor", "href": "https://github.com/Momin-786/Modito-Online_Code_Editor", "language": "JavaScript", "langColor": "#f1e05a", "updated": "1 months ago" },
+    { "id": 8, "name": "Hammerr Bidding", "href": "https://github.com/Momin-786/Hammerr_Bidding-", "language": "JavaScript", "langColor": "#f1e05a", "updated": "1 months ago" },
+    { "id": 9, "name": "Shopwave Flutter", "href": "https://github.com/Momin-786/Shopwave_Flutter", "language": "Dart", "langColor": "#f1e05a", "updated": "1 months ago" },
+    { "id": 10, "name": "Checkmate Flutter", "href": "https://github.com/Momin-786/Checkmate_flutter", "language": "C++", "langColor": "#f1e05a", "updated": "1 months ago" },
+    { "id": 11, "name": "SkyVault Weatherly", "href": "https://github.com/Momin-786/SkyVault_Weatherly", "language": "Dart", "langColor": "#f1e05a", "updated": "1 months ago" },
+    { "id": 12, "name": "MoBlog", "href": "https://github.com/Momin-786/MoBlog", "language": "Dart", "langColor": "#f1e05a", "updated": "1 months ago" },
+    { "id": 13, "name": "Fuelo", "href": "https://github.com/Momin-786/Fuelo", "language": "TypeScript", "langColor": "#3178c6", "updated": "1 months ago" },
+    { "id": 14, "name": "QR Studio", "href": "https://github.com/Momin-786/QR_Studio", "language": "Python", "langColor": "#3572a5", "updated": "1 months ago" },
+    { "id": 15, "name": "FitPage", "href": "https://github.com/Momin-786/FitPage", "language": "TypeScript", "langColor": "#3178c6", "updated": "2 months ago" },
+    { "id": 16, "name": "Developer Portfolios", "href": "https://github.com/Momin-786/developer-portfolios", "language": null, "langColor": null, "updated": "2 months ago" },
+    { "id": 17, "name": "Forage Midas", "href": "https://github.com/Momin-786/forage-midas", "language": null, "langColor": null, "updated": "2 months ago" },
+    { "id": 18, "name": "Software Architecture Design", "href": "https://github.com/Momin-786/Software_Architecture_Design", "language": "Java", "langColor": "#b07219", "updated": "1 years ago" },
+    { "id": 19, "name": "Momin 7861", "href": "https://github.com/Momin-786/Momin-7861", "language": null, "langColor": null, "updated": "1 years ago" },
+    { "id": 20, "name": "PF Lab Programs In C", "href": "https://github.com/Momin-786/PF-Lab-Programs-In-C", "language": "C", "langColor": "#f1e05a", "updated": "1 years ago" },
+    { "id": 21, "name": "Data Structures In Java", "href": "https://github.com/Momin-786/Data_Structures_In_Java", "language": "Java", "langColor": "#b07219", "updated": "1 years ago" }
+  ],
+  "pinnedProjects": [
     {
       "id": 1,
-      "title": "E-Commerce Platform",
-      "description": "A full-featured e-commerce platform with product listings, cart functionality, user authentication, and payment integration. Built with React, Node.js, and MongoDB.",
-      "technologies": ["React", "Node.js", "MongoDB", "Stripe", "Tailwind CSS"],
-      "github": "https://github.com/abdulmomin",
-      "live": "#",
-      "featured": true
+      "title": "TrackMate Journey Tracking System",
+      "description": "Production-ready cross-platform journey tracking platform with real-time GPS tracking, intelligent fuel estimation, social features, and multi-mode transport support. Full-stack microservices architecture.",
+      "technologies": ["Spring Boot", "Java", "Kafka", "PostgreSQL", "ScyllaDB", "Redis", "React", "Flutter"],
+      "language": "Spring Boot",
+      "langColor": "#f1e05a",
+      "stars": 16,
+      "forks": 18,
+      "github": "https://github.com/Momin-786/WorkForge",
+      "demo": "https://www.trackmate.page/"
     },
     {
       "id": 2,
-      "title": "Task Management App",
-      "description": "A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration features.",
-      "technologies": ["React", "Firebase", "TypeScript", "Framer Motion"],
-      "github": "https://github.com/abdulmomin",
-      "live": "#",
-      "featured": true
+      "title": "Ripple",
+      "description": "Ripple is a production-ready, decentralized peer-to-peer messaging application that operates entirely over Bluetooth Low Energy (BLE) mesh networks.",
+      "technologies": ["Flutter", "Next.js", "TypeScript", "Kotlin", "Bluetooth Low Energy", "X25519"],
+      "language": "Flutter",
+      "langColor": "#f1e05a",
+      "stars": 11,
+      "forks": 15,
+      "github": "https://github.com/Momin-786/Ripple",
+      "demo": "https://ripple.abdulmomin.dev"
     },
     {
       "id": 3,
-      "title": "Social Media Dashboard",
-      "description": "A comprehensive social media analytics dashboard that aggregates data from multiple platforms and presents insights through interactive charts.",
-      "technologies": ["Next.js", "Chart.js", "REST APIs", "Tailwind CSS"],
-      "github": "https://github.com/abdulmomin",
-      "live": "#",
-      "featured": true
+      "title": "StockLens",
+      "description": "AI-Powered Stock Market Analysis and Investment Advisor. This application is not for real trading, but rather a mock analytical platform for educational and decision-support purposes.",
+      "technologies": ["React", "TypeScript", "Python", "TensorFlow", "PostgreSQL", "Node.js", "Express"],
+      "language": "React",
+      "langColor": "#61dafb",
+      "stars": 42,
+      "forks": 2,
+      "github": "https://github.com/Momin-786/StockLens",
+      "demo": "https://stocklens.abdulmomin.dev"
     },
     {
       "id": 4,
-      "title": "Weather App",
-      "description": "A beautiful weather application with location-based forecasts, animated weather icons, and a 7-day forecast view.",
-      "technologies": ["React", "OpenWeather API", "CSS Animations"],
-      "github": "https://github.com/abdulmomin",
-      "live": "#",
-      "featured": false
-    },
-    {
-      "id": 5,
-      "title": "Blog Platform",
-      "description": "A full-stack blog platform with markdown support, categories, tags, and an admin dashboard for content management.",
-      "technologies": ["Next.js", "PostgreSQL", "Prisma", "MDX"],
-      "github": "https://github.com/abdulmomin",
-      "live": "#",
-      "featured": false
-    },
-    {
-      "id": 6,
-      "title": "Chat Application",
-      "description": "A real-time chat application with private messaging, group chats, file sharing, and emoji support.",
-      "technologies": ["React", "Socket.io", "Node.js", "MongoDB"],
-      "github": "https://github.com/abdulmomin",
-      "live": "#",
-      "featured": false
+      "title": "ResuMate",
+      "description": "A full-stack resume builder application that allows users to create ATS-optimized resumes in minutes. It features real-time previews, professional templates, smart writing assistance, and seamless PDF/DOCX exports.",
+      "technologies": ["Next.js 14", "React", "TypeScript", "Tailwind CSS", "Supabase", "Google Gemini API", "Framer Motion"],
+      "language": "Next.js 14",
+      "langColor": "#f1e05a",
+      "stars": 28,
+      "forks": 12,
+      "github": "https://resumate.abdulmomin.dev",
+      "demo": "https://resumate.abdulmomin.dev"
     }
   ]
 }

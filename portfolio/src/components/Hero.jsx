@@ -16,6 +16,10 @@ export default function Hero() {
     document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' });
   };
 
+  const scrollDown = () => {
+    document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' });
+  };
+
   return (
     <section id="hero" className={`hero-section${visible ? ' visible' : ''}`}>
       <p className="hero-greeting">Hi, my name is</p>
@@ -28,6 +32,12 @@ export default function Hero() {
       <a href="#contact" className="hero-cta" onClick={handleContact}>
         Check out my work!
       </a>
+
+      <button className="hero-scroll-btn" onClick={scrollDown} aria-label="Scroll down">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="m9 18 6-6-6-6" />
+        </svg>
+      </button>
     </section>
   );
 }

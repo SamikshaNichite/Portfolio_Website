@@ -1,0 +1,186 @@
+.scroll-nav {
+  position: fixed;
+  right: 32px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 50;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+@media (min-width: 1024px) {
+  .scroll-nav {
+    display: flex;
+  }
+}
+
+/* Vertical gradient line behind buttons */
+.scroll-nav__line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(249, 115, 22, 0.2),
+    transparent
+  );
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Each nav button */
+.scroll-nav__btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.scroll-nav__btn:focus {
+  outline: none;
+}
+
+/* Tooltip */
+.scroll-nav__tooltip {
+  position: absolute;
+  right: 56px;
+  top: 50%;
+  transform: translateY(-50%) translateX(8px);
+  padding: 6px 12px;
+  border-radius: 6px;
+  background-color: #0d1117;
+  border: 1px solid rgba(249, 115, 22, 0.2);
+  font-size: 12px;
+  font-family: 'SF Mono', 'Fira Code', 'Fira Mono', 'Roboto Mono', monospace;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  box-shadow: 0 0 15px rgba(6, 182, 212, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.scroll-nav__btn:hover .scroll-nav__tooltip {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+
+.scroll-nav__tooltip-arrow {
+  color: rgb(251, 146, 60);
+  font-weight: 700;
+}
+
+.scroll-nav__tooltip-label {
+  color: #6b7280;
+  font-weight: 400;
+}
+
+.scroll-nav__tooltip-label.active {
+  color: rgb(251, 146, 60);
+  font-weight: 700;
+}
+
+/* Inner wrapper */
+.scroll-nav__inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Dashed spinning ring — only visible when active */
+.scroll-nav__ring {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  border-radius: 50%;
+  border: 1px dashed rgba(249, 115, 22, 0.5);
+  transition: all 0.5s ease-out;
+
+  /* inactive state */
+  width: 16px;
+  height: 16px;
+  opacity: 0;
+  transform: rotate(0deg) scale(0);
+}
+
+.scroll-nav__ring.active {
+  width: 100%;
+  height: 100%;
+  opacity: 1;
+  transform: rotate(180deg) scale(1);
+  animation: spin-slow 8s linear infinite;
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* Center dot / icon */
+.scroll-nav__dot {
+  position: relative;
+  z-index: 10;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease-out;
+
+  /* inactive */
+  width: 12px;
+  height: 12px;
+  background-color: #1a2035;
+  border: 1px solid #2a3550;
+}
+
+.scroll-nav__btn:hover .scroll-nav__dot {
+  width: 16px;
+  height: 16px;
+  border-color: rgba(251, 146, 60, 0.5);
+  background-color: rgba(249, 115, 22, 0.2);
+}
+
+.scroll-nav__dot.active {
+  width: 32px;
+  height: 32px;
+  background-color: #1a2035;
+  border: 1px solid rgb(251, 146, 60);
+  box-shadow: 0 0 20px rgba(34, 211, 238, 0.4);
+}
+
+/* Icon inside dot */
+.scroll-nav__dot .nav-icon {
+  transition: all 0.3s ease;
+  /* inactive — hidden */
+  width: 0;
+  height: 0;
+  opacity: 0;
+  transform: scale(0);
+}
+
+.scroll-nav__dot.active .nav-icon {
+  width: 16px;
+  height: 16px;
+  opacity: 1;
+  transform: scale(1);
+  color: rgb(251, 146, 60);
+}

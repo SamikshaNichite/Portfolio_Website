@@ -4,7 +4,7 @@ export default function Contact() {
   return (
     <section id="contact" className="contact-section">
       <p className="contact-overline">
-        <span className="section-num">04.</span> What's Next?
+        <span className="section-num">06.</span> What's Next?
       </p>
       <h2 className="contact-heading">Get In Touch</h2>
       <p className="contact-desc">

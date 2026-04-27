@@ -1,44 +1,55 @@
 .social-sidebar {
+  width: 40px;
   position: fixed;
   bottom: 0;
   left: 40px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0;
+  right: auto;
   z-index: 10;
+  color: var(--light-slate);
 }
 
 .social-sidebar ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.social-sidebar ul::after {
+  content: '';
+  display: block;
+  width: 1px;
+  height: 90px;
+  margin: 0 auto;
+  background-color: var(--light-slate);
 }
 
 .social-sidebar ul li a {
-  color: var(--slate);
-  transition: color 0.3s, transform 0.3s;
-  display: block;
+  padding: 10px;
+  display: inline-block;
+  text-decoration: none;
+  text-decoration-skip-ink: auto;
+  color: var(--light-slate);
+  transition: var(--transition);
 }
 
-.social-sidebar ul li a:hover {
+.social-sidebar ul li a:hover,
+.social-sidebar ul li a:focus {
   color: var(--green);
   transform: translateY(-3px);
+  outline: none;
 }
 
 .sidebar-line {
-  width: 1px;
-  height: 90px;
-  background: var(--slate);
-  margin-top: 16px;
+  display: none;
 }
 
 @media (max-width: 1080px) {
   .social-sidebar {
     left: 20px;
+    right: auto;
   }
 }
 
